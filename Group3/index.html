@@ -1,0 +1,106 @@
+<link rel="stylesheet" href="style.css">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Page - Group of 3</title>
+</head>
+<body>
+    <!-- Task 2: Semantic Elements -->
+    <header>
+        <h1>Our Group Page - Members: Lacson, Gallardo, Galang, Flores, Navarro, Geronimo</h1>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#about">About Us</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Task 1 & Enhanced Content -->
+    <section id="home">
+        <h2>Welcome to Our Group Space</h2>
+        <p>We are a team of 6 individuals with diverse skills and interests, working together on collaborative projects. Below is more about each member, plus a group registration form for our activities.</p>
+        
+        <!-- Enhanced: Image with alt text -->
+        <img src="photo.png" width="600" height="600">
+
+        <!-- Enhanced: Ordered list of group roles -->
+        <h3>Our Group Roles</h3>
+        <ol>
+            <li>Lacson - Technical Lead</li>
+            <li>Gallardo - Technical Assistant</li>
+            <li>Galang - Photo Specialist</li>
+            <li>Flores - Research Analyst</li>
+            <li>Navarro - Technical Assistant</li>
+            <li>Geronimo - Research Analyst</li>
+        </ol>
+    </section>
+
+    <!-- Task 2: Article Section for Each Member -->
+    <section id="about">
+        <h2>About Each Group Member</h2>
+        
+        <article>
+            <h3>Lacson</h3>
+            <p>Hi, my full name is Althea Margarett Ramos Lacson. I am 18 years old. I was born on 28th of March, year 2007. Currently, I am residing in Barrangay Santa Ana, at municipality of Pateros. One thing that you have to know about my personality is I am somehow complicated. Sometimes I am kind and empathetic, but most of the time I am not. Kidding aside, my personality is actually not entirely innapropriate. The beauty you would see in me is a reflection of how you would treat me, and so is my ugly side. I'm someone who's just starting to learn about web development. I enjoy exploring how websites are built and hope to create more amazing digital experiences in the future!^-^</p>
+            <!-- Enhanced: Unordered list of skills -->
+       
+            <h3>Gallardo</h3>
+            <p>Greatings fellow classmates and teacher's, my name is Chat V. Gallardo, and 18 years old, currently living in 706 Heron St, G-2 Village, Barangay Pinagsama, Taguig City. I am currently studying at Pateros Technological College and my course that I have taken is Information Technology. My hobbies that i like are listening to music, drawing just doodles and lastly reading some books. The things that i wanna achieve for myself is being an architect or even a game developer.f</p>
+        
+       
+            <h3>Galang</h3>
+            <p>My name is Mwhail Ashlee Galang, and I am a 21-year a  student who enjoys learning new things and improving myself every day. I am a friendly person who loves spending time with my family and friends because they make me happy and support me in many ways. In my free time, I like watching movies and playing badminton since it helps me stay active and healthy believe that with hard work, determination, and a positive attitude, I can achieve my goals and become a better person in the future.</p>
+            
+            <h3>Flores</h3>
+            <p>I am Samantha Flores from Lower Bicutan, Taguig City. I am 19 years old and currently studying at Pateros Technological College, taking the course Information Technology. My dream is to finish my studies and be able to support the needs of my parents. When I feel bored, I usually use TikTok, watch reels, and play online games.</p>
+            
+            <h3>Navarro</h3>
+            <p>My name is Ashley V. Navarro. I am 18 years old and currently studying at Pateros Technological College and my program that I have taken is Bachelor of Science in Information Technology. I love cats and dogs, because they are cute and adorable. I also do portraits, sometimes, when I feel like doing it.</p> 
+            
+            <h3>Geronimo</h3>
+            <p>Colt bernabe Geronimo. I am 22 years old and currently studying at Pateros Technological College. The program I have taken is Bachelor of Science in Information Technology. I love playing bassketball,online games  because I  also enjoy bonding and especially with  my friends.</p> 
+            
+             </section>
+
+
+    <!-- Task 3: Registration Form with Enhancements -->
+    <section id="contact">
+        <h2>Group Activity Registration</h2>
+        <form action="#" method="post">
+            <label for="member-name">Full Name (Select Group Member):</label><br>
+            <input type="text" id="member-name" name="member-name" list="group-members" required><br>
+            <datalist id="group-members">
+                <option value="Lacson"></option>
+                <option value="Gallardo"></option>
+                <option value="Galang"></option>
+                <option value="Flores"></option>
+                <option value="Navarro"></option>
+                <option value="Bernabe"></option>
+            </datalist><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="password">Registration Password:</label><br>
+            <input type="password" id="password" name="password" required><br><br>
+
+            <!-- Enhanced: Date and Number input types -->
+            <label for="activity-date">Preferred Activity Date:</label><br>
+            <input type="date" id="activity-date" name="activity-date" required><br><br>
+
+            <label for="participant-count">Number of Additional Guests (0-5):</label><br>
+            <input type="number" id="participant-count" name="participant-count" min="0" max="5" required><br><br>
+
+            <input type="submit" value="Submit Registration">
+        </form>
+    </section>
+
+    <!-- Task 2: Footer -->
+    <footer>
+        <p>&copy; 2026 Our Group (Lacson, Gallardo, Galang, Flores, Navarro, Geronimo). All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

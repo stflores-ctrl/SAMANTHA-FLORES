@@ -1,0 +1,171 @@
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f8efff; /* Soft light purple-pink background */
+    color: #4a2b5a; /* Deep purple text base */
+    line-height: 1.6;
+    padding: 0 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-position: center;
+}
+
+/* Header Styles */
+header {
+    background: linear-gradient(135deg, #9c27b0, #e91e63); /* Purple to pink gradient */
+    color: white;
+    padding: 2rem;
+    text-align: center;
+    border-radius: 10px;
+    margin: 2rem 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 2rem;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+/* Navigation Styles */
+nav {
+    background-color: #ba68c8; /* Medium purple-pink */
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 1.5rem;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #ffcdd2; /* Light pink highlight */
+}
+
+/* Section & Article Styles */
+section {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 6px rgba(156, 39, 176, 0.15);
+}
+
+section h2 {
+    color: #9c27b0; /* Deep purple */
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #f48fb1; /* Light pink accent line */
+    padding-bottom: 0.5rem;
+}
+
+section h3 {
+    color: #c2185b; /* Vibrant pink */
+    margin: 1rem 0;
+}
+
+section p {
+    margin-bottom: 1rem;
+}
+
+/* Image Styles */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin: 1.5rem 0;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+/* List Styles */
+ol, ul {
+    margin-left: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+ol li {
+    color: #7b1fa2; /* Dark purple */
+    font-weight: 500;
+    margin: 0.5rem 0;
+}
+
+ul li {
+    color: #d81b60; /* Bright pink */
+    list-style-type: square;
+}
+
+/* Form Styles */
+form {
+    background-color: #f3e5f5; /* Very light purple */
+    padding: 2rem;
+    border-radius: 8px;
+    border-left: 4px solid #9c27b0;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #4a2b5a;
+    font-weight: 500;
+}
+
+input, datalist {
+    width: 100%;
+    padding: 0.8rem;
+    margin-bottom: 1.2rem;
+    border: 1px solid #ce93d8; /* Light purple border */
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+input:focus {
+    outline: none;
+    border-color: #9c27b0;
+    box-shadow: 0 0 5px rgba(156, 39, 176, 0.3);
+}
+
+input[type="submit"] {
+    background-color: #e91e63; /* Bright pink */
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    padding: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #c2185b; /* Darker pink */
+}
+
+/* Footer Styles */
+footer {
+    background-color: #4a2b5a; /* Deep dark purple */
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin: 2rem 0;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    nav a {
+        display: block;
+        margin: 0.8rem 0;
+    }
+}
